@@ -4,3 +4,4 @@ This repository provides core modules required to run [Drumee Service Router](ht
 - Input
 - Output
 - Session
+- Exception
